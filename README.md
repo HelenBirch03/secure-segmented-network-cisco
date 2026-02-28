@@ -82,3 +82,23 @@ Add DHCP
 Introduce firewall (pfSense)
 
 Expand lab with monitoring tools
+
+## 📸 Screenshots
+
+### VLAN Configuration
+![VLAN Creation](screenshots/vlan_creation.png)
+
+### Port Assignment
+![Port Assignment](screenshots/vlan_port_assignment.png)
+
+### Trunk Configuration
+![Trunk](screenshots/trunk_configuration.png)
+
+### Inter-VLAN Routing
+![Routing](screenshots/inter_vlan_routing_config.png)
+
+### Connectivity Test
+![Ping Test](screenshots/inter_vlan_ping_test.png)
+
+### ACL Security Test
+![ACL](screenshots/acl_security_test.png)
